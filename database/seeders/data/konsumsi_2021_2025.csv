@@ -1,0 +1,6 @@
+tahun,konsumsi_kg_perkapita_tahun,level_data,status_asumsi,status_data,keterangan
+2021,80.90,PROVINSI,0,RESMI,Data sumber Satu Data Lampung tingkat provinsi (diterapkan seragam pada 15 kabupaten/kota)
+2022,80.88,PROVINSI,0,RESMI,Data sumber Satu Data Lampung tingkat provinsi (diterapkan seragam pada 15 kabupaten/kota)
+2023,81.36,PROVINSI,0,RESMI,Data sumber Satu Data Lampung tingkat provinsi (diterapkan seragam pada 15 kabupaten/kota)
+2024,79.20,PROVINSI,0,RESMI,Data sumber Satu Data Lampung tingkat provinsi (diterapkan seragam pada 15 kabupaten/kota)
+2025,79.20,PROVINSI,1,ASUMSI,Asumsi menggunakan nilai konsumsi tahun 2024 karena data resmi 2025 belum tersedia
