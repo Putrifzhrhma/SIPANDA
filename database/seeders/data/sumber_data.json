@@ -1,0 +1,93 @@
+[
+  {
+    "kode_sumber": "SRC-PRODUKSI-LAMPUNG",
+    "nama_dataset": "Produksi Tanaman Padi (ton GKG) per Kabupaten/Kota",
+    "instansi": "Dinas Ketahanan Pangan, Tanaman Pangan, dan Hortikultura Provinsi Lampung (Satu Data Lampung)",
+    "url": "https://opendata.lampungprov.go.id/dataset/produksi-tanaman-padi-ton",
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "2021–2025",
+    "cakupan": "15 kabupaten/kota Provinsi Lampung (data tahunan)",
+    "satuan": "ton GKG",
+    "status_data": "RESMI",
+    "lisensi_catatan": "Data terbuka Pemerintah Provinsi Lampung. Total 15 kabupaten/kota tiap tahun dicocokkan dengan total BPS; rincian 2025 per kabupaten belum dicocokkan satu per satu dengan BPS. Baris agregat 1800 diabaikan karena anomali 2021 (285.453 ton vs 2.485.452,78 ton) dan pembulatan; kolom X/Y diabaikan.",
+    "is_open_required": true
+  },
+  {
+    "kode_sumber": "SRC-PENDUDUK-BPS",
+    "nama_dataset": "Proyeksi Penduduk Kabupaten/Kota Provinsi Lampung 2020–2035 Hasil SP2020",
+    "instansi": "BPS Provinsi Lampung (diakses melalui berkas Bappeda Provinsi Lampung)",
+    "url": "https://bappeda.lampungprov.go.id/index.php/berkas/Proyeksi%20Penduduk%20Kabupaten_Kota%20Provinsi%20Lampung%202020-2035%20Hasil%20Sensus%20Penduduk%202020.pdf",
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "2021–2025",
+    "cakupan": "15 kabupaten/kota Provinsi Lampung",
+    "satuan": "jiwa",
+    "status_data": "RESMI",
+    "lisensi_catatan": "Publikasi resmi proyeksi penduduk hasil Sensus Penduduk 2020; total 15 kabupaten/kota cocok dengan total provinsi tiap tahun.",
+    "is_open_required": true
+  },
+  {
+    "kode_sumber": "SRC-KONSUMSI-LAMPUNG",
+    "nama_dataset": "Persentase / Konsumsi Pangan (Beras) per Kapita Provinsi Lampung",
+    "instansi": "Dinas Ketahanan Pangan, Tanaman Pangan, dan Hortikultura Provinsi Lampung (Satu Data Lampung)",
+    "url": "https://opendata.lampungprov.go.id/dataset/presentase-konsumsi-pangan-per-kapita",
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "2021–2024 (2025 asumsi dari 2024)",
+    "cakupan": "Tingkat Provinsi Lampung (diterapkan seragam untuk 15 kabupaten/kota)",
+    "satuan": "kg/kapita/tahun",
+    "status_data": "RESMI",
+    "lisensi_catatan": "Keterbatasan wajib: hanya tersedia pada level provinsi sehingga variasi pola konsumsi lokal antarkabupaten/kota tidak tercermin; angka 2025 menggunakan angka 2024 (79,20 kg/kapita/tahun) sebagai ASUMSI. Pembanding nasional 2024 (~92,4 kg/kapita/tahun) lebih tinggi.",
+    "is_open_required": true
+  },
+  {
+    "kode_sumber": "SRC-BATAS-HDX",
+    "nama_dataset": "Indonesia (Lampung) Administrative Boundary Polygons Levels 1–4 (COD-AB)",
+    "instansi": "UN OCHA / Humanitarian Data Exchange (HDX)",
+    "url": "https://data.amerigeoss.org/dataset/indonesia-lampung-administrative-boundary-polygons-levels-1-4",
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "valid_on 1 April 2020 (pembaruan HDX 23 Juni 2026)",
+    "cakupan": "Level 2 difilter ke kode provinsi 18 (15 kabupaten/kota; poligon Danau dikeluarkan)",
+    "satuan": "poligon EPSG:4326",
+    "status_data": "RESMI",
+    "lisensi_catatan": "Disederhanakan sekitar 30 meter untuk WebGIS; satu poligon tidak valid pasca-penyederhanaan diperbaiki menggunakan Fix Geometries. Join data wajib memakai kode wilayah (1801–1813, 1871, 1872).",
+    "is_open_required": false
+  },
+  {
+    "kode_sumber": "SRC-OSM-GEOFABRIK",
+    "nama_dataset": "Jaringan Jalan OpenStreetMap Indonesia / Lampung (QuickOSM / Geofabrik)",
+    "instansi": "OpenStreetMap Contributors / QuickOSM",
+    "url": "https://download.geofabrik.de/asia/indonesia.html",
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "Snapshot jaringan OSM 2026 (2.515 segmen: 908 trunk, 1.015 primary, 592 secondary)",
+    "cakupan": "Provinsi Lampung (kelas trunk, primary, secondary)",
+    "satuan": "garis / kilometer",
+    "status_data": "RESMI",
+    "lisensi_catatan": "ODbL OpenStreetMap. Diekstrak via QuickOSM dan dipakai untuk perhitungan jarak jaringan aksesibilitas serta overlay peta P1. Kualitas dan konektivitas mengikuti kontribusi OSM dan tidak selalu mencerminkan kondisi aktual jalan di lapangan.",
+    "is_open_required": false
+  },
+  {
+    "kode_sumber": "SRC-SIMOTANDI-SAWAH",
+    "nama_dataset": "Luas Baku Sawah pada Fase Pertanaman Padi (Landsat 8), Edisi 214 (7–22 April 2025)",
+    "instansi": "Kementerian Pertanian RI (SIMOTANDI)",
+    "url": null,
+    "tanggal_akses": "2025-04-22",
+    "periode_cakupan": "Snapshot April 2025 (statis)",
+    "cakupan": "15 kabupaten/kota Provinsi Lampung (total 363.869 ha; sumber provinsi 363.871 ha)",
+    "satuan": "hektare (ha)",
+    "status_data": "RESMI",
+    "lisensi_catatan": "URL unduhan spesifik belum dicantumkan dalam berkas acuan proyek (OD-11). Diperlakukan statis untuk menghitung produktivitas relatif 2025 (bukan produktivitas agronomis resmi berbasis luas panen).",
+    "is_open_required": false
+  },
+  {
+    "kode_sumber": "SRC-DIGITASI-FASILITAS",
+    "nama_dataset": "Digitasi Mandiri Titik Fasilitas Distribusi Beras (8 Gudang Bulog & Pelabuhan Panjang)",
+    "instansi": "Tim Peneliti SI-04 (Google Maps, Citra Satelit, Street View, RKPD Lampung 2026, Pemberitaan Resmi)",
+    "url": null,
+    "tanggal_akses": "2026-12-02",
+    "periode_cakupan": "Baseline 2026 (9 titik lolos kriteria)",
+    "cakupan": "Provinsi Lampung (8 gudang Bulog + 1 Pelabuhan Panjang)",
+    "satuan": "titik EPSG:4326",
+    "status_data": "RESMI",
+    "lisensi_catatan": "Seluruh 9 titik baseline telah terpetakan dari berkas fasilitas_terhitung.geojson. Sampel fasilitas tidak mewakili seluruh gudang Bulog di Lampung (~15 gudang menurut pemberitaan / 13 kompleks gudang induk) maupun seluruh pelabuhan RKPD. Ganjar Agung berstatus perkiraan (lolos kriteria, bukan terverifikasi); Mulang Maya aktif/disewakan belum pasti; URL bukti primer per titik belum seluruhnya dicatat (OD-11).",
+    "is_open_required": false
+  }
+]
